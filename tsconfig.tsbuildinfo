@@ -1,0 +1,1 @@
+{"root":["./src/renderer/main.ts","./src/renderer/vite-env.d.ts","./src/renderer/app.vue","./src/renderer/pages/accountspage.vue","./src/renderer/pages/addaccountpage.vue","./src/renderer/pages/repospage.vue","./src/renderer/pages/settingspage.vue","./src/renderer/pages/statspage.vue","./src/preload/index.ts"],"version":"5.9.3"}

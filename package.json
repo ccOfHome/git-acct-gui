@@ -13,32 +13,30 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vue-tsc -b && vite build",
     "build:electron": "npm run build && tsc -p tsconfig.main.json && tsc -p tsconfig.preload.json",
     "start": "electron .",
     "pack": "npm run build:electron && electron-builder --dir",
     "dist": "npm run build:electron && electron-builder",
     "dist:mac": "npm run build:electron && electron-builder --mac",
     "dist:win": "npm run build:electron && electron-builder --win",
-    "lint": "eslint src --ext .ts,.tsx",
-    "typecheck": "tsc --noEmit"
+    "lint": "eslint src --ext .ts,.vue",
+    "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
     "electron-store": "^10.0.0",
-    "git-acct": "workspace:*",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0"
+    "git-acct": "^0.0.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
   },
   "devDependencies": {
     "@types/node": "^22",
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.3",
+    "@vitejs/plugin-vue": "^5.2.3",
     "electron": "^33.2.0",
     "electron-builder": "^25.1.8",
     "typescript": "^5.9.2",
-    "vite": "^6.0.3"
+    "vite": "^6.0.3",
+    "vue-tsc": "^2.2.8"
   },
   "build": {
     "appId": "com.ccOfHome.git-acct-gui",
